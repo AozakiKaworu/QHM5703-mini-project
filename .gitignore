@@ -1,0 +1,13 @@
+# dataset and large files (do not upload)
+MLEndYD_images/
+MLEndYD_images_small/
+MLEnd/
+*.npz
+*.jpg
+*.png
+*.pkl
+*.zip
+*.mp4
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
